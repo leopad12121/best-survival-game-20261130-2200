@@ -1,0 +1,26 @@
+[
+  {
+    "caption": "Day 1 morning — campfire built, shelter up, valley bright",
+    "name": "1-day.jpg",
+    "query": "?shot=day&seed=7",
+    "seed": 7
+  },
+  {
+    "caption": "Deep night — survivor in the firelight as wolves circle",
+    "name": "2-night.jpg",
+    "query": "?shot=night&seed=7",
+    "seed": 7
+  },
+  {
+    "caption": "Chopping wood — chips flying, +1 wood popup fresh",
+    "name": "3-gather.jpg",
+    "query": "?shot=gather&seed=7",
+    "seed": 7
+  },
+  {
+    "caption": "Away from the fire at night — a wolf bites, screen flashing red",
+    "name": "4-threat.jpg",
+    "query": "?shot=threat&seed=7",
+    "seed": 7
+  }
+]
